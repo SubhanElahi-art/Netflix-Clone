@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+background-image: url(assets/img/.jpg);
+height: 80vh;
+position: relative;
+background-position: center center;
+background-repeat: no-repeat;
+background-size: max(1200px, 100vw);
+}
+  .main .box{
+    height: 80vh;
+    width: 100%;
+    opacity: 0.44;
+    background-color: black;
+    position: absolute;
+    top: 0;
+ }
+ nav{
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+
+ }
+ nav img{
+    color: red;
+    width: 104px; 
+    /* positon relative sy ye img ka color  bahair a jye gha  */
+    position: relative;
+    z-index: 10;
+ }
+ nav button{
+    position: relative;
+    z-index: 10;
+ }
+ .hero{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+ }
